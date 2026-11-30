@@ -1,0 +1,298 @@
+html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-position: center;
+}
+
+main.info-page {
+    display: block;           
+    min-height: 0;
+    padding: 20px;
+    text-align: left;
+}
+
+
+main.info-page p {
+    color: black;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: none;
+    margin: 0 0 16px 0;
+}
+
+main.info-page a {
+    font-size: 18px;
+}
+body { 
+    background-color: #000000;
+    background-image:url("images/background.png");
+    background-size: cover;
+    background-repeat: repeat;
+    text-align: center;
+
+} 
+
+
+.page-title {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #c9331e;
+    font-size: 64px;
+    margin: 10px 0 5px 0;
+    text-align: center;
+    font-weight: normal;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+main.info-page .page-subtitle {
+    text-align: center;
+}
+
+
+.info-section {
+    background-color: #ddd8d2;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.info-section h2 {
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 0 0 15px 0;
+}
+
+
+.split {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.split .split-text {
+    flex: 1;
+}
+
+.split figure {
+    flex: 0 0 40%;
+    margin: 0;
+}
+
+.split.reverse {
+    flex-direction: row-reverse;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: grayscale(100%);
+}
+
+figcaption {
+    color: #d0cece;
+    font-size: 13px;
+    font-family: arial, helvetica, sans-serif;
+    margin-top: 6px;
+    text-align: left;
+}
+
+
+.timeline {
+    border-left: 3px solid #c9331e;
+    padding-left: 20px;
+    margin: 0;
+    list-style: none;
+}
+
+.timeline li {
+    margin-bottom: 20px;
+}
+
+.timeline .year {
+    display: block;
+    color: #c9331e;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24px;
+}
+
+.timeline p {
+    margin: 0;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery img {
+    height: 180px;
+    object-fit: cover;
+}
+
+
+.video-row {
+    display: flex;
+    gap: 25px;
+}
+
+.video-box {
+    flex: 1;
+}
+
+.video-box h3 {
+    color: rgb(0, 0, 0);
+    font-family: arial, helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+/* Keeps any video at a 16:9 shape and responsive */
+.video-frame {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+}
+
+.video-frame iframe,
+.video-frame video,
+.video-frame .video-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-family: arial, helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 1024px;
+}
+
+nav {
+    height: 25px;
+    text-align: center;
+    padding-top: 14px;
+    margin-top: 10px;
+}
+
+a {
+    color: #c9331e;
+    font-size: 18px;
+    font-family: arial, helvetica, sans-serif;
+}
+nav a {
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+footer p {
+    color: rgb(208, 206, 206);
+    font-size: 10px;
+    text-align: center;
+    margin-top: 300px;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+
+.transcript {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-left: 3px solid #c9331e;
+    padding: 15px 20px;
+    max-height: 350px;
+    overflow-y: auto;      /* scrolls if the transcript is long */
+}
+
+.transcript p {
+    font-size: 16px;
+}
+
+.transcript .speaker {
+    font-weight: bold;
+    color: #c9331e;
+}
+
+
+.sources ul {
+    color: white;
+    font-family: arial, helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.sources a {
+    font-size: 16px;
+}
+
+
+.page-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 800px) {
+    .split,
+    .split.reverse,
+    .video-row {
+        flex-direction: column;
+    }
+
+    .split figure {
+        flex: none;
+        width: 100%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    body { 
+    background-color: black;
+    background-image:url("images/background.png");
+    background-size: cover;
+    background-repeat: repeat;
+    text-align: center;
+    }
+    footer {
+    background-color: rgba(0, 0, 0, 0.544);
+    height: 100px;
+    
+
+}
+}

@@ -1,0 +1,142 @@
+html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-position: center;
+}
+
+body { 
+    background-color: #000000;
+    background-image:url("images/background.png");
+    background-size: cover;
+    background-repeat: repeat;
+    text-align: center;
+
+} 
+ 
+
+header {
+    
+    text-align: center;
+    width: 1024px;
+     display: flex;
+  flex-direction: column;
+}
+
+nav {
+    height: 25px;
+    text-align: center;
+    padding-top: 14px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.544);
+    height: 100px;
+    
+
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 1024px;
+}
+h1 {
+    color: black;
+    font-size: 14px;
+    font-family: arial, helvetica, sans-serif;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    font-family: arial, helvetica, sans-serif;
+}
+a {
+    color: #c9331e;
+    font-size: 18px;
+    font-family: arial, helvetica, sans-serif;
+}
+nav a {
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+footer p {
+    color: rgb(208, 206, 206);
+    font-size: 10px;
+    text-align: center;
+    margin-top: 300px;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.map {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.line-one { 
+    color: #c9331e;
+    font-size: 115px;
+    margin-top: 0px;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 1024px;
+}
+
+.line-two { 
+color:black;
+font-size: 25px;
+text-align: center;
+
+}
+.line-one, .line-two {
+    display: block;
+}
+
+main {
+    min-height: 400px;
+    display: flex;
+    flex-direction: row;       /* text left, image right */
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    padding-top: 70px;
+}
+
+.text-box {
+    flex: 1;                   /* text takes the remaining space */
+    text-align: left;
+}
+
+main img {
+    flex: 0 0 auto;
+    width: 45%;                /* replaces the invalid max-width: auto */
+    height: 500px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    /* padding-left: 250px;  <- removed, it was pushing the image away */
+}
+
+main p {
+    color: black;              /* see note below */
+    font-size: 18px;
+    font-family: arial, helvetica, sans-serif;
+    text-align: left;
+    margin: 0 0 40px 0;
+}
+main p {
+    background-color: #E3EBF4;
+    border-radius : 15px;
+    display: inline-block;  
+    padding: 6px 12px;   
+}
