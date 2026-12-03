@@ -98,7 +98,7 @@ figure img {
 }
 
 figcaption {
-     color: white;
+    color: black;
     font-size: 13px;
     font-family: arial, helvetica, sans-serif;
     margin-top: 6px;
@@ -210,9 +210,9 @@ a {
 }
 nav a {
     text-decoration: none;
-    padding-left: 10px;
-    padding-right: 10px;
-    font-size: 18px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 17px;
     font-weight: bold;
 
 }
@@ -246,7 +246,7 @@ footer p {
 
 
 .sources ul {
-    color: white;
+    color: black;
     font-family: arial, helvetica, sans-serif;
     font-size: 16px;
     line-height: 1.6;
