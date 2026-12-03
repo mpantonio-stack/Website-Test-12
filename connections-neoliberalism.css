@@ -312,4 +312,16 @@ footer p {
     height: 100%;
     border: 0;
 }
+.info-section .split .split-text li {
+  display: list-item;
+  font-size: 18px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+}
+.split .split-text li {
+    font-size: 18px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
